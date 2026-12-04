@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://micro-ki.de">
-  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/hero-terminal.svg" alt="Micro KI+ — Spezialisierte KI-Werkzeuge mit deterministischer Logik vor generativer KI" width="100%">
+  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/hero-reactor.jpg" alt="Micro KI+ — Spezialisierte KI-Werkzeuge mit deterministischer Logik vor generativer KI" width="100%">
 </a>
 
 <p align="center">
@@ -40,7 +40,7 @@
 ## 01 // Parser API KI+ — Dokumenten-Extraction mit festem JSON-Vertrag
 
 <a href="https://parser-api.micro-ki.de">
-  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-parser-api.svg" alt="Parser API KI+ — REST-API für Rechnungen, Gutschriften, Lieferscheine, Bestellungen, Kontoauszüge und Lebensläufe" width="100%">
+  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-parser-api.jpg" alt="Parser API KI+ — REST-API für Rechnungen, Gutschriften, Lieferscheine, Bestellungen, Kontoauszüge und Lebensläufe" width="100%">
 </a>
 
 Die **[Parser API KI+](https://parser-api.micro-ki.de)** nimmt Geschäftsdokumente als `multipart/form-data` entgegen und liefert ein **garantiert stabiles JSON-Schema** zurück. Strukturierte E-Rechnungen, EDI-Nachrichten und Bankformate werden in unter 2 Sekunden rein deterministisch ohne KI verarbeitet; PDFs, Scans, Fotos (`JPG`, `PNG`, `WEBP`, `TIFF`, `HEIC`) und Office-Dateien (`DOCX`, `ODT`, `TXT`) werden über **Mistral in der EU** ausgelesen, kaufmännisch nachgeprüft (Summen, Salden, Modulo-97-IBAN) und unmittelbar nach der Antwort vom Server gelöscht.
@@ -91,7 +91,7 @@ Jeder Dokumenttyp besitzt einen eigenen Endpunkt, damit z. B. eine eingegangene 
 ## 02 // Bewerber Tool KI+ — Maßgeschneiderte Bewerbung mit Faktenprüfung
 
 <a href="https://bewerber-tool.micro-ki.de">
-  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-bewerber-tool.svg" alt="Bewerber Tool KI+ — Anschreiben, Lebenslauf und Begleitmail in 4 Schritten erstellen" width="100%">
+  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-bewerber-tool.jpg" alt="Bewerber Tool KI+ — Anschreiben, Lebenslauf und Begleitmail in 4 Schritten erstellen" width="100%">
 </a>
 
 Das **[Bewerber Tool KI+](https://bewerber-tool.micro-ki.de)** erstellt aus einem vorhandenen Lebenslauf (`PDF`, `DOCX`, `ODT`, `TXT`) und einer konkreten Stellenanzeige (URL oder Text) in vier geführten Schritten ein komplettes Bewerbungspaket: **individuelles Anschreiben**, **auf die Stelle zugeschnittener Lebenslauf** und **passende Begleitmail**.
@@ -119,7 +119,7 @@ Das **[Bewerber Tool KI+](https://bewerber-tool.micro-ki.de)** erstellt aus eine
 ## 03 // Fake Checker KI+ — Echtzeit-Schutz vor Fake-Shops, Phishing & Betrug
 
 <a href="https://fake-checker.micro-ki.de">
-  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-fake-checker.svg" alt="Fake Checker KI+ — Online-Shops, Links, E-Mails, SMS und Telefonnummern kostenlos prüfen" width="100%">
+  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/card-fake-checker.jpg" alt="Fake Checker KI+ — Online-Shops, Links, E-Mails, SMS und Telefonnummern kostenlos prüfen" width="100%">
 </a>
 
 Der **[Fake Checker KI+](https://fake-checker.micro-ki.de)** prüft verdächtige Online-Shops, URLs, E-Mails, SMS, Telefonnummern und Texte in Echtzeit per Server-Sent Events (SSE). Bevor ein Sprachmodell psychologische Druckmuster oder Textinhalte bewertet, führt unsere Engine harte technische Prüfungen durch: **DNS-Auflösung, RDAP/WHOIS-Domainalter, SSL/TLS-Zertifikate, Handelsregister-Abgleich, Impressums-Erreichbarkeit und Warnlisten**.
@@ -148,7 +148,7 @@ Der **[Fake Checker KI+](https://fake-checker.micro-ki.de)** prüft verdächtige
 ## ⚙️ Engineering, Architektur & KI-Workflows
 
 <a href="https://micro-ki.de/wie-wir-entwickeln">
-  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/engineering-pipeline.svg" alt="Micro KI+ Software-Architektur: Deterministik vor LLM, 123 Golden-Master Fixtures, PHP 8.5 und Symfony 7.4" width="100%">
+  <img src="https://raw.githubusercontent.com/Micro-KI/.github/main/profile/assets/engineering-pipeline.jpg" alt="Micro KI+ Software-Architektur: Deterministik vor LLM, 123 Golden-Master Fixtures, PHP 8.5 und Symfony 7.4" width="100%">
 </a>
 
 Unsere Werkzeuge folgen strengen Software-Engineering-Standards statt schnellen Prototyp-Hacks. Auf unserem Plattform-Hub **[micro-ki.de](https://micro-ki.de)** dokumentieren wir unsere Architektur und Entwicklungsprozesse offen:
