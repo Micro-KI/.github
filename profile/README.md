@@ -20,6 +20,10 @@
   <a href="https://micro-ki.de/wie-wir-entwickeln"><strong>Architektur &amp; Tests</strong></a>
 </p>
 
+<p align="center">
+  <sub>🇬🇧 <strong>English developers:</strong> Our platform and consumer tools target the German-speaking DACH region, while <strong>Parser API KI+</strong> provides English REST endpoints, fixed JSON schemas, <a href="https://parser-api.micro-ki.de/doku">English endpoint specs (.md / .pdf)</a>, and official English integrations for <a href="https://github.com/Micro-KI/n8n-nodes-parser-api-ki"><strong>n8n</strong></a> &amp; <a href="https://github.com/Micro-KI/make-app-parser-api-ki"><strong>Make</strong></a>.</sub>
+</p>
+
 </div>
 
 ---
@@ -31,7 +35,7 @@
 
 | Live-Werkzeug | Fokus & Spezialaufgabe | Deterministische Engine *(0 KI)* | KI-Inferenz | Preismodell *(Kein Abo)* |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Parser API KI+](https://parser-api.micro-ki.de)**<br/>*([Überblick](https://micro-ki.de/parser-api))* | B2B-Dokumenten-Parser REST-API für **[n8n](https://parser-api.micro-ki.de/n8n)**, **[Make](https://parser-api.micro-ki.de/make)** & eigene Workflows (`6` feste JSON-Schemas) | **[XRechnung & ZUGFeRD](https://parser-api.micro-ki.de/xrechnung-zugferd)**, Factur-X, Peppol, UBL, EDIFACT, `camt.052/053/054`, `MT940/942` (`< 2 s`) + Modulo-97-IBAN- & Summenprüfung | **Mistral EU** (`api.eu.mistral.ai`) für PDF-OCR, Fotos, DOCX, ODT & TXT | **Prepaid-Credits** ab **[4,90 € für 80 Credits](https://parser-api.micro-ki.de/starten)** *(Sandbox-Key kostenlos)* |
+| **[Parser API KI+](https://parser-api.micro-ki.de)**<br/>*([Überblick](https://micro-ki.de/parser-api))* | B2B-Dokumenten-Parser REST-API für **[n8n](https://parser-api.micro-ki.de/n8n)**, **[Make](https://parser-api.micro-ki.de/make)** & eigene Workflows (`6` feste JSON-Schemas) | **[XRechnung & ZUGFeRD](https://parser-api.micro-ki.de/xrechnung-zugferd)**, Factur-X, Peppol, UBL, EDIFACT, `camt.052/053/054`, `MT940/942` (`< 2 s`) + Modulo-97-IBAN- & Summenprüfung | **Mistral EU** (`api.eu.mistral.ai`) für PDF-OCR, Fotos, DOCX, ODT & TXT | **Prepaid-Credits** ab **[4,90 € für 150 Credits](https://parser-api.micro-ki.de/starten)** *(Sandbox-Key kostenlos)* |
 | **[Bewerber Tool KI+](https://bewerber-tool.micro-ki.de)**<br/>*([Überblick](https://micro-ki.de/bewerber-tool))* | Maßgeschneiderte Bewerbung (Anschreiben, Lebenslauf, Begleitmail) in 4 Schritten aus Lebenslauf + Stellenanzeige | Feste Fakten- & Belegregeln: unbelegte Anforderungen werden markiert; Schicht, Reisen oder Führerschein nie ohne Beleg zugesagt | **Mistral EU** (`api.eu.mistral.ai`) ohne Modelltraining mit Nutzerdaten | **Lesen & Kopieren 0,00 €** · Komplettes ZIP-Paket (PDF, DOCX, TXT, ICS) **2,99 € einmalig** |
 | **[Fake Checker KI+](https://fake-checker.micro-ki.de)**<br/>*([Überblick](https://micro-ki.de/fake-checker))* | Echtzeit-Analyse (SSE) von Fake-Shops, Phishing-Mails, Smishing-SMS, Telefonnummern & verdächtigen Texten | DNS-Records, RDAP/WHOIS-Domainalter, SSL/TLS-Zertifikate, Handelsregister, Impressums-Check & Warnlisten | **OpenRouter & Google Gemini** (USA) für semantische Manipulationsmuster | **100 % kostenlos** & ohne Account *(inkl. [Browser-Add-ons](https://fake-checker.micro-ki.de/browser-erweiterung))* |
 
